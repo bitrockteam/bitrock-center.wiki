@@ -1,0 +1,17 @@
+apps/backend/.env
+
+```
+PORT=3000
+DATABASE_URL=postgresql://postgres.srefiqyvwyenjzzcqivd:1bnHSAN0fxEh92Zf@aws-0-eu-central-1.pooler.supabase.com:6543/postgres
+SUPABASE_PROJECT_URL=https://srefiqyvwyenjzzcqivd.supabase.co
+SUPABASE_PROJECT_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNyZWZpcXl2d3llbmp6emNxaXZkIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc0MzcwNDY0NiwiZXhwIjoyMDU5MjgwNjQ2fQ.O1tFNfGdaQM1IiXguAGh2Fi2Kg2ahCGUNFC0DPW8_k0
+```
+
+apps/frontend/.env
+
+```
+NEXT_PUBLIC_SUPABASE_URL=https://srefiqyvwyenjzzcqivd.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNyZWZpcXl2d3llbmp6emNxaXZkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDM3MDQ2NDYsImV4cCI6MjA1OTI4MDY0Nn0.prlA-rthwmVFQSd8VL0NevHDft1s5_FWnkp-fpOT6DU
+NEXT_PUBLIC_SERVER_URL=http://localhost:3000
+NEXT_PUBLIC_REDIRECT_URL=http://localhost:3001
+```
